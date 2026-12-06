@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JARVIS STUDIO — JARVIS SOFTWARE</title>
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ background:#070d18;
+ color:#edf6ff;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:22px 8%;
+ border-bottom:1px solid #183047;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
+.logo span{color:#00c8ff}
+nav a{
+ color:#a9bdd0;
+ text-decoration:none;
+ margin-left:25px;
+}
+nav a:hover{color:#00c8ff}
+.hero{
+ text-align:center;
+ padding:105px 20px 90px;
+ background:radial-gradient(ellipse at center,#123451,#070d18 70%);
+}
+.hero small{color:#00c8ff;letter-spacing:4px}
+h1{font-size:58px;margin:22px 0}
+h1 span{color:#00c8ff}
+.hero p{color:#9db0c5;font-size:19px;line-height:1.7}
+.btn{
+ display:inline-block;
+ margin-top:25px;
+ padding:16px 32px;
+ background:#00b9ec;
+ color:#00101b;
+ text-decoration:none;
+ border-radius:9px;
+ font-weight:bold;
+ transition:.2s;
+}
+.btn:hover{
+ background:#42d7ff;
+ transform:translateY(-3px);
+ box-shadow:0 8px 30px #00bfff55;
+}
+section{padding:75px 8%}
+h2{text-align:center;font-size:34px;margin-bottom:45px}
+.studio{
+ max-width:1100px;
+ margin:auto;
+ background:linear-gradient(145deg,#12253a,#0c1727);
+ border:1px solid #205071;
+ border-radius:22px;
+ padding:35px;
+ box-shadow:0 15px 55px #00172c88;
+}
+.studio-top{text-align:center;padding:15px 0 30px}
+.studio-top h3{font-size:32px;margin:10px 0;color:#fff}
+.studio-top p{color:#9db0c5;line-height:1.7}
+.label{
+ display:inline-block;
+ color:#00c8ff;
+ border:1px solid #087da5;
+ border-radius:30px;
+ padding:8px 16px;
+ font-size:12px;
+ letter-spacing:2px;
+}
+.modules{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ margin-top:20px;
+}
+.module{
+ background:#0a1422;
+ border:1px solid #1b3852;
+ border-radius:15px;
+ padding:15px;
+ transition:.2s;
+}
+.module:hover{transform:translateY(-5px);border-color:#00bfff}
+.picture{
+ height:155px;
+ border-radius:10px;
+ overflow:hidden;
+ background:#102d48;
+}
+.picture img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ display:block;
+}
+.module h4{font-size:16px;margin:18px 0 10px}
+.module p{
+ color:#9db0c5;
+ line-height:1.6;
+ font-size:14px;
+ min-height:65px;
+}
+.purchase{
+ text-align:center;
+ margin-top:35px;
+ padding-top:30px;
+ border-top:1px solid #1b3852;
+}
+.purchase p{color:#a9bdd0;line-height:1.6}
+.price{
+ font-size:34px;
+ font-weight:bold;
+ color:#00c8ff;
+ margin:15px 0;
+}
+.about{
+ text-align:center;
+ color:#a9bdd0;
+ line-height:1.9;
+ max-width:750px;
+ margin:auto;
+}
+footer{
+ text-align:center;
+ padding:30px;
+ border-top:1px solid #183047;
+ color:#71869e;
+}
+@media(max-width:750px){
+ nav{display:none}
+ h1{font-size:39px}
+ .modules{grid-template-columns:1fr}
+ .studio{padding:20px}
+ section{padding:55px 5%}
+ .hero{padding:75px 18px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo"><span>JARVIS</span> SOFTWARE</div>
+ <nav>
+  <a href="#studio">JARVIS STUDIO</a>
+  <a href="#about">О проекте</a>
+  <a href="#buy">Купить</a>
+ </nav>
+</header>
+
+<div class="hero">
+ <small>YOUR DIGITAL WORKSPACE</small>
+ <h1>Знакомься с <span>JARVIS STUDIO</span></h1>
+ <p>
+  Три инструмента для работы с видео.<br>
+  Одна программа. Единый интерфейс. Без лишних приложений.
+ </p>
+ <a class="btn" href="#studio">ИЗУЧИТЬ ВОЗМОЖНОСТИ</a>
+</div>
+
+<section id="studio">
+ <h2>Одна программа — три возможности</h2>
+
+ <div class="studio">
+  <div class="studio-top">
+   <span class="label">ALL-IN-ONE SOFTWARE</span>
+   <h3>J.A.R.V.I.S. STUDIO</h3>
+   <p>
+    Универсальная программа для создания и обработки
+    видеоконтента. Все три инструмента собраны
+    в одном приложении.
+   </p>
+  </div>
+
+  <div class="modules">
+   <div class="module">
+    <div class="picture">
+     <img src="images/downloader.jpg" alt="Video Downloader">
+    </div>
+    <h4>VIDEO DOWNLOADER</h4>
+    <p>Загружай видео и аудио с помощью удобного интерфейса и простого управления.</p>
+   </div>
+
+   <div class="module">
+    <div class="picture">
+     <img src="images/circle.jpg" alt="Circle Video">
+    </div>
+    <h4>CIRCLE VIDEO</h4>
+    <p>Создавай вертикальные ролики с круглым видео и собственным фоном.</p>
+   </div>
+
+   <div class="module">
+    <div class="picture">
+     <img src="images/banner.jpg" alt="Banner Editor">
+    </div>
+    <h4>BANNER EDITOR</h4>
+    <p>Добавляй рекламные баннеры и визуальные вставки в видеоролики.</p>
+   </div>
+  </div>
+
+  <div class="purchase" id="buy">
+   <span class="label">ТРИ МОДУЛЯ В ОДНОМ ПРИЛОЖЕНИИ</span>
+   <div class="price">JARVIS STUDIO</div>
+   <p>
+    Получи доступ ко всем возможностям
+    программы в одном приложении.
+   </p>
+
+   <a class="btn"
+      href="https://playerok.com/products/48423f4c15af-jarvis-studio----nabor-iz-3-instrumentov"
+      target="_blank"
+      rel="noopener noreferrer">
+      КУПИТЬ НА PLAYEROK →
+   </a>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <h2>О JARVIS SOFTWARE</h2>
+ <div class="about">
+  JARVIS SOFTWARE — авторские инструменты
+  для работы с видео и цифровым контентом.
+  <br>
+  Наша цель — объединять полезные возможности
+  в удобных и понятных программах.
+ </div>
+</section>
+
+<footer>
+ © 2026 JARVIS SOFTWARE
+ <br><br>
+ JARVIS STUDIO — ALL IN ONE
+</footer>
+
+</body>
+</html>
